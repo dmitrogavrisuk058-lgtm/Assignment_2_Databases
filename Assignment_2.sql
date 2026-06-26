@@ -1,4 +1,4 @@
-﻿explain analyze
+﻿
 select cl.name, cl.surname, cl.address, prod.product_name, ord.order_date
 from opt_clients as cl
 left join public.opt_orders ord on cl.id = ord.client_id
@@ -13,7 +13,7 @@ group by cl.name, cl.surname, cl.address, prod.product_name, ord.order_date;
 
 
 
-explain analyze
+
 with my_cte as (
     select prod.product_name, ord.order_date, ord.client_id
     from opt_orders ord
